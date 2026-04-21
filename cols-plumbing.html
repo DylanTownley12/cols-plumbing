@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Col's Plumbing & Heating | Gas Engineer | North West</title>
+<meta name="description" content="Col's Plumbing & Heating — professional gas engineer and plumbing services across the North West. 5 star rated, available 24 hours. Call or WhatsApp today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f1ec;
+    --dark: #141210;
+    --navy: #1a2332;
+    --accent: #e85d1a;
+    --accent2: #ff7a3d;
+    --text: #1a1815;
+    --muted: #7a7570;
+    --border: #e0d8ce;
+    --card: #ffffff;
+    --light: #faf8f5;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 70px;
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: var(--dark);
+  }
+
+  .nav-logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #fff;
+    text-transform: uppercase;
+  }
+
+  .nav-logo span { color: var(--accent); }
+
+  .nav-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(232,93,26,0.15);
+    border: 1px solid rgba(232,93,26,0.3);
+    border-radius: 3px;
+    color: var(--accent2);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 6px 12px;
+    text-transform: uppercase;
+  }
+
+  .nav-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--accent2);
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.8); }
+  }
+
+  .nav-cta {
+    background: var(--accent);
+    border-radius: 3px;
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .nav-cta:hover { background: var(--accent2); }
+
+  /* HERO */
+  .hero {
+    background: var(--dark);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 100px 40px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg-text {
+    position: absolute;
+    right: -40px; top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 22vw;
+    font-weight: 800;
+    color: rgba(255,255,255,0.02);
+    line-height: 1;
+    pointer-events: none;
+    text-transform: uppercase;
+    letter-spacing: -4px;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -1px;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+
+  .hero h1 span { color: var(--accent); display: block; }
+
+  .hero-sub {
+    color: #888;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 36px;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    animation: fadeUp 0.6s 0.3s ease both;
+  }
+
+  .btn-orange {
+    background: var(--accent);
+    border-radius: 3px;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 14px 28px;
+    text-decoration: none;
+    transition: background 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-orange:hover { background: var(--accent2); }
+
+  .btn-outline {
+    border: 1px solid #333;
+    border-radius: 3px;
+    color: #aaa;
+    font-size: 0.9rem;
+    padding: 14px 28px;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* HERO RIGHT */
+  .hero-right { animation: fadeUp 0.6s 0.3s ease both; }
+
+  .hero-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: #222;
+    border: 1px solid #222;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+
+  .hero-stat {
+    background: #1a1815;
+    padding: 24px;
+  }
+
+  .hs-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .hs-label { font-size: 0.75rem; color: #666; }
+
+  .hero-reviews {
+    background: #1a1815;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 20px;
+  }
+
+  .review-stars { color: #f59e0b; font-size: 1rem; margin-bottom: 10px; }
+
+  .review-text {
+    font-size: 0.85rem;
+    color: #aaa;
+    line-height: 1.6;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+
+  .review-author { font-size: 0.72rem; color: #555; }
+
+  /* STRIP */
+  .strip {
+    background: var(--accent);
+    padding: 14px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+  }
+
+  .strip-item {
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* SECTIONS */
+  section { padding: 80px 40px; }
+
+  .section-label {
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+
+  .section-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .section-sub {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    max-width: 480px;
+    margin-bottom: 48px;
+  }
+
+  /* SERVICES */
+  .services { background: var(--light); }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+
+  .service-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 24px 20px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .service-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+  }
+
+  .service-icon { font-size: 1.6rem; margin-bottom: 12px; }
+
+  .service-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+
+  .service-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+  /* WHY US */
+  .why { background: var(--navy); color: #fff; }
+  .why .section-title { color: #fff; }
+  .why .section-sub { color: #7a8999; }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+  }
+
+  .why-item {
+    border-left: 3px solid var(--accent);
+    padding-left: 20px;
+  }
+
+  .why-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    color: #fff;
+  }
+
+  .why-desc { font-size: 0.82rem; color: #7a8999; line-height: 1.6; }
+
+  /* REVIEWS */
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+  }
+
+  .review-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+  }
+
+  .rc-stars { color: #f59e0b; margin-bottom: 12px; }
+
+  .rc-text {
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.7;
+    font-style: italic;
+    margin-bottom: 14px;
+  }
+
+  .rc-author { font-size: 0.75rem; font-weight: 500; color: var(--text); }
+
+  /* PRICING */
+  .pricing { background: var(--light); }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .price-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 28px 24px;
+    text-align: center;
+  }
+
+  .price-card.featured {
+    background: var(--dark);
+    border-color: var(--accent);
+  }
+
+  .price-service {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+
+  .price-card.featured .price-service { color: #fff; }
+
+  .price-amount {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .price-note { font-size: 0.72rem; color: var(--muted); }
+  .price-card.featured .price-note { color: #666; }
+
+  .pricing-disclaimer {
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-align: center;
+    padding: 12px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+
+  /* CONTACT */
+  .contact { background: var(--dark); color: #fff; }
+  .contact .section-title { color: #fff; }
+  .contact .section-sub { color: #888; }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  .contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+
+  .cd-icon {
+    width: 38px; height: 38px;
+    background: #1e1c1a;
+    border: 1px solid #2a2825;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1rem;
+  }
+
+  .hours-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 24px;
+  }
+
+  .hours-item {
+    background: #1a1815;
+    border: 1px solid #252320;
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-size: 0.78rem;
+  }
+
+  .hours-day { color: #666; margin-bottom: 2px; }
+  .hours-time { color: var(--accent); font-weight: 500; }
+
+  .wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25D366;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 0.92rem;
+    font-weight: 500;
+    padding: 15px 28px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+    margin-top: 28px;
+  }
+
+  .wa-btn:hover { opacity: 0.88; }
+
+  .contact-form {
+    background: #1a1815;
+    border: 1px solid #252320;
+    border-radius: 10px;
+    padding: 32px;
+  }
+
+  .contact-form h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 20px;
+  }
+
+  .form-group { margin-bottom: 14px; }
+
+  .form-group label {
+    display: block;
+    font-size: 0.68rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 6px;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    background: #111;
+    border: 1px solid #252320;
+    border-radius: 4px;
+    color: #fff;
+    font-family: 'Barlow', sans-serif;
+    font-size: 0.88rem;
+    padding: 11px 14px;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus { border-color: var(--accent); }
+
+  .form-group textarea { height: 80px; resize: none; }
+  .form-group select option { background: #111; }
+
+  .form-submit {
+    background: var(--accent);
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    font-family: 'Barlow', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 13px;
+    width: 100%;
+    transition: background 0.2s;
+  }
+
+  .form-submit:hover { background: var(--accent2); }
+
+  /* FOOTER */
+  footer {
+    background: #0a0908;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-top: 1px solid #1a1815;
+  }
+
+  footer p { font-size: 0.75rem; color: #444; }
+  footer span { color: var(--accent); }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 768px) {
+    nav { padding: 0 20px; }
+    .nav-badge { display: none; }
+    .hero { padding: 90px 20px 50px; }
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-right { display: none; }
+    section { padding: 60px 20px; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .strip { gap: 20px; padding: 14px 20px; }
+    footer { flex-direction: column; text-align: center; padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Col's <span>Plumbing</span> & Heating</div>
+  <div class="nav-badge">Open 24 Hours</div>
+  <a href="#contact" class="nav-cta">Get a Quote</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-text">Plumbing</div>
+  <div class="hero-grid">
+    <div>
+      <div class="hero-tag">⭐ 5.0 · 46 Reviews · Gas Safe Registered</div>
+      <h1>North West's<br>Trusted<br><span>Plumber.</span></h1>
+      <p class="hero-sub">Boilers, leaks, installations and full heating systems — Col's Plumbing & Heating delivers professional, reliable work across the North West. Available 24 hours.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/447703288612" class="btn-orange">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Us
+        </a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats-grid">
+        <div class="hero-stat"><div class="hs-num">5.0⭐</div><div class="hs-label">Google Rating</div></div>
+        <div class="hero-stat"><div class="hs-num">46</div><div class="hs-label">Reviews</div></div>
+        <div class="hero-stat"><div class="hs-num">24h</div><div class="hs-label">Available</div></div>
+        <div class="hero-stat"><div class="hs-num">100%</div><div class="hs-label">5 Star Reviews</div></div>
+      </div>
+      <div class="hero-reviews">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Very efficient and professional. Lovely lads. Fitted a boiler for me and did a fantastic job."</div>
+        <div class="review-author">— Google Review</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-item">✓ Gas Safe Registered</div>
+  <div class="strip-item">✓ Available 24 Hours</div>
+  <div class="strip-item">✓ 5 Star Rated</div>
+  <div class="strip-item">✓ North West Coverage</div>
+  <div class="strip-item">✓ Free Quotes</div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-label">What we do</div>
+  <h2 class="section-title">Our Services</h2>
+  <p class="section-sub">From emergency leaks to full boiler installations — we cover it all professionally and efficiently.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🔥</div>
+      <div class="service-name">Boiler Installation</div>
+      <div class="service-desc">Full boiler supply and installation. All major brands. Gas Safe certified.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🚿</div>
+      <div class="service-name">Shower Installation</div>
+      <div class="service-desc">Electric and power shower installation. Full plumbing and fitting.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <div class="service-name">Leak Detection & Repair</div>
+      <div class="service-desc">Fast detection and repair of plumbing leaks before they cause damage.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🚽</div>
+      <div class="service-name">Toilet Installation</div>
+      <div class="service-desc">Supply and fit or fit only — all toilet types and cisterns.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🚰</div>
+      <div class="service-name">Tap Installation & Repair</div>
+      <div class="service-desc">Kitchen, bathroom, and outdoor taps. Supply and fit available.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">💧</div>
+      <div class="service-name">Water Tank & Heater</div>
+      <div class="service-desc">Hot water tank and water heater installation and repair.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔩</div>
+      <div class="service-name">Pipe Repair</div>
+      <div class="service-desc">Burst, leaking, or corroded pipes repaired quickly and cleanly.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <div class="service-name">Outdoor Plumbing</div>
+      <div class="service-desc">Outdoor tap installation and external plumbing system repair.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="section-label">Why Col's</div>
+  <h2 class="section-title">Why Choose Us</h2>
+  <p class="section-sub">With a perfect 5 star rating across 46 reviews, the results speak for themselves.</p>
+  <div class="why-grid">
+    <div class="why-item">
+      <div class="why-title">Gas Safe Registered</div>
+      <div class="why-desc">All our gas work is carried out by fully qualified, Gas Safe registered engineers. Your safety is our priority.</div>
+    </div>
+    <div class="why-item">
+      <div class="why-title">5 Star Service</div>
+      <div class="why-desc">46 five-star Google reviews. We take pride in our work and always leave the job clean and tidy.</div>
+    </div>
+    <div class="why-item">
+      <div class="why-title">Available 24 Hours</div>
+      <div class="why-desc">Plumbing emergencies don't wait. Neither do we — available around the clock across the North West.</div>
+    </div>
+    <div class="why-item">
+      <div class="why-title">Honest Pricing</div>
+      <div class="why-desc">Free quotes, no hidden charges. We tell you exactly what it'll cost before any work begins.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-label">Reviews</div>
+  <h2 class="section-title">What Customers Say</h2>
+  <p class="section-sub">Don't take our word for it — here's what our customers think.</p>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="rc-stars">★★★★★</div>
+      <div class="rc-text">"Very efficient and professional. Lovely lads. Fitted a boiler for me and did a fantastic job. Thank you 👍🏻"</div>
+      <div class="rc-author">Google Review</div>
+    </div>
+    <div class="review-card">
+      <div class="rc-stars">★★★★★</div>
+      <div class="rc-text">"Colby and his lads were professional and provided a top quality service. Left everything spotless and got the job done. 10/10 would recommend."</div>
+      <div class="rc-author">Google Review</div>
+    </div>
+    <div class="review-card">
+      <div class="rc-stars">★★★★★</div>
+      <div class="rc-text">"Great price, reliable and professional. Not much more you could ask for really. A lovely bunch of lads."</div>
+      <div class="rc-author">Google Review</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="section-label">Pricing</div>
+  <h2 class="section-title">Estimated Prices</h2>
+  <p class="section-sub">Transparent pricing — no hidden costs. Get in touch for a free exact quote.</p>
+  <div class="pricing-grid">
+    <div class="price-card">
+      <div class="price-service">Boiler Installation</div>
+      <div class="price-amount">From £1,500</div>
+      <div class="price-note">Supply & fit, inc. labour</div>
+    </div>
+    <div class="price-card featured">
+      <div class="price-service">Call Out / Repair</div>
+      <div class="price-amount">From £80</div>
+      <div class="price-note">Available 24 hours</div>
+    </div>
+    <div class="price-card">
+      <div class="price-service">Shower Installation</div>
+      <div class="price-amount">From £200</div>
+      <div class="price-note">Fit only price</div>
+    </div>
+    <div class="price-card">
+      <div class="price-service">Tap Installation</div>
+      <div class="price-amount">From £60</div>
+      <div class="price-note">Per tap, fit only</div>
+    </div>
+  </div>
+  <div class="pricing-disclaimer">⚠️ Prices are estimated and may vary depending on the job. Contact us for a free, no-obligation quote.</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-label">Get in touch</div>
+  <h2 class="section-title">Book a Job</h2>
+  <p class="section-sub">Message us on WhatsApp or fill in the form — we'll get back to you fast.</p>
+  <div class="contact-grid">
+    <div>
+      <div class="contact-detail"><div class="cd-icon">📞</div><span>07703 288612</span></div>
+      <div class="contact-detail"><div class="cd-icon">📍</div><span>North West, England</span></div>
+      <div class="contact-detail"><div class="cd-icon">🕐</div><span>Available 24 Hours, 7 Days</span></div>
+      <div class="hours-grid">
+        <div class="hours-item"><div class="hours-day">Monday – Friday</div><div class="hours-time">24 Hours</div></div>
+        <div class="hours-item"><div class="hours-day">Saturday</div><div class="hours-time">24 Hours</div></div>
+        <div class="hours-item"><div class="hours-day">Sunday</div><div class="hours-time">24 Hours</div></div>
+        <div class="hours-item"><div class="hours-day">Emergencies</div><div class="hours-time">Always Open</div></div>
+      </div>
+      <a href="https://wa.me/447703288612" target="_blank" class="wa-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Us Now
+      </a>
+    </div>
+    <div class="contact-form">
+      <h3>Quick Enquiry</h3>
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="f-name" placeholder="John Smith" />
+      </div>
+      <div class="form-group">
+        <label>Service Needed</label>
+        <select id="f-service">
+          <option value="">Select a service...</option>
+          <option>Boiler Installation</option>
+          <option>Emergency Repair</option>
+          <option>Leak Detection</option>
+          <option>Shower Installation</option>
+          <option>Tap Installation/Repair</option>
+          <option>Toilet Installation</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Your Phone Number</label>
+        <input type="tel" id="f-phone" placeholder="07XXX XXXXXX" />
+      </div>
+      <div class="form-group">
+        <label>Tell us more</label>
+        <textarea id="f-notes" placeholder="Describe the job..."></textarea>
+      </div>
+      <button class="form-submit" onclick="submitForm()">Send via WhatsApp →</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <span>Col's Plumbing & Heating Ltd</span> · North West, England</p>
+  <p>Gas Safe Registered · Available <span>24 Hours</span></p>
+</footer>
+
+<script>
+  function submitForm() {
+    const name = document.getElementById('f-name').value.trim();
+    const service = document.getElementById('f-service').value;
+    const phone = document.getElementById('f-phone').value.trim();
+    const notes = document.getElementById('f-notes').value.trim();
+    if (!name || !phone) return alert('Please fill in your name and phone number!');
+    const msg = `Hi Col's Plumbing! I'd like to book a job.\n\nName: ${name}\nService: ${service || 'Not specified'}\nPhone: ${phone}${notes ? '\n\nDetails: ' + notes : ''}`;
+    window.open(`https://wa.me/447703288612?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+</script>
+</body>
+</html>
